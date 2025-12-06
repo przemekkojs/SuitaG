@@ -1,0 +1,113 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+html {
+    background: linear-gradient(120deg, #1a2a6c, #1f95b2, #00258a);
+    background-size: 300% 300%;
+    animation: skyAnimation 20s ease infinite;
+}
+
+@keyframes skyAnimation {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+body {
+    color: white;
+    font-family: "Caveat";
+    text-align: center;
+    text-shadow: 2px 2px #232323;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.app {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.img-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+}
+
+.cover {
+    max-width: 75vh;
+    max-height: 75vh;
+    border-radius: 10px;
+    border: 5px solid white;
+    box-shadow: 0px 0px 20px white;
+}
+
+.player-container {
+    height: 25vh;
+    min-height: 200px;
+    background-color: #111111;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.info {
+    font-size: 48px;
+    margin-bottom: 12px;
+}
+
+.player {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 32px;
+}
+
+.controls {
+    width: 80px;
+    height: 80px;
+    transition: 0.2s;
+    background-color: inherit;
+}
+
+.controls:hover {
+    background-color: #232323;
+}
+
+.controls:active {
+    background-color: gray;
+}
+
+.slider {
+    width: 80%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 24px;
+}
+
+#seekbar {
+    flex: 1;
+    -webkit-appearance: none;
+    height: 6px;
+    background: #333;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+#seekbar::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 18px;
+    height: 18px;
+    background: white;
+    border-radius: 50%;
+    cursor: pointer;
+}

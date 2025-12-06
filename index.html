@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Suita w G</title>
+        <link href="./css/style.css" rel="stylesheet">
+        <meta charset="utf-8">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <main class="app">
+            <div class="img-container">
+                <img class="cover" src="./resources/img/Cover_CD.jpg">
+            </div>
+            
+            <div class="player-container">
+                <div class="info" id="info">
+                    I: Precatio
+                </div>
+                
+                <div class="slider">
+                    <span id="currentTime">0:00</span>
+                    <input type="range" id="seekbar" value="0" min="0" max="100">
+                    <span id="duration">0:00</span>
+                </div>
+                
+
+                <div class="player">
+                    <img class="controls" id="prev" src="./resources/img/prev.svg" onclick="prevPart()">
+                    <img class="controls" id="playPause" src="./resources/img/pause.svg" onclick="playPausePart()">
+                    <img class="controls" id="next" src="./resources/img/next.svg" onclick="nextPart()">
+                </div>
+            </div>
+        </main>
+    </body>
+
+    <script src="./js/index.js"></script>
+</html>
